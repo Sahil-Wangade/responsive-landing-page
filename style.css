@@ -1,0 +1,137 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+
+header{
+    height:90px;
+    background-color:#4a5859;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding-right:20px;
+}
+
+.header_logo{
+    height:85px;
+    width:120px;
+    background-image:url("Fithub_Logo.jpg");
+    background-size:contain;
+    background-repeat:no-repeat;
+    margin-left:10px;
+}
+
+.header_menu{
+    list-style:none;
+    color:white;
+    font-size:16px;
+    font-weight:700;
+    display:flex;
+    gap:30px;
+}
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+    text-align: center;
+  }
+  .header_menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0 0 0;   
+    /* margin : top right bottom left */
+  }
+
+  .header_logo {
+    margin-bottom: 10px;
+  }
+}
+
+.header_menu li{
+    cursor:pointer;
+}
+/* ********************************************************* */
+.Hero_section_bg{
+    height:610px;
+    background-image:url("Hero_section_bg.jpg");
+    background-size:cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.Hero_section_heading h1{
+    color:white;
+    font-size:50px;
+    margin-left:10px;
+}
+
+.Hero_section_para{
+    color:white;
+    height:100px;
+    width:600px;
+    margin-left:15px;
+}
+
+.Hero_section_button{
+    height:100px;
+    width:200px;
+    background-color:grey;
+    color: white;
+    font-size:50px;
+    font-weight:700;
+    margin:30px;
+    display:flex;
+    align-items:center;
+    border-radius:45px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px){
+  .Hero_section_heading h1{
+    font-size: 32px;
+    text-align: center;
+  }
+.Hero_section_para {
+    width: 100%;
+    font-size: 14px;
+    text-align: center;
+    padding: 0 10px;
+    height: auto;
+  }
+  .Hero_section_button {
+    width: 160px;
+    height: 60px;
+    font-size: 24px;
+    margin: 20px auto;
+    padding-left:35px;
+  }
+}
+/* *********************************************** */
+.footer-container{
+    height:100px;
+    background-color:#4a5859;
+    color:white;
+    font-weight:700;
+    font-size:20px;;
+    display:flex;
+    align-items:center;
+    gap:30px;
+    padding-left:10px;
+}
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    height: auto;
+    gap: 15px;
+    font-size: 16px;
+    padding: 20px 10px;
+  }
+
+  .footer-container img {
+    width: 30px;
+    height: 30px;
+  }
+}
